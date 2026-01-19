@@ -111,6 +111,4 @@ Users earn trust scores calculated from:
 - New User: 50-69 score
 - Caution: Below 50 score
 
-## Project Info
 
-**INFO6250 Project** - Created by Nishal Save ( NUID: 002039310 )
